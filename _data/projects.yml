@@ -146,31 +146,6 @@
     <a href="https://arxiv.org/abs/2509.26476">Regression Language Models for Code</a>
 
 
-- title: "Evaluating LoRA for GNN-based model adaptation"
-  supervisors: ["Andrés Tello", "Alexander Lazovik"]
-  available: true
-  date: 2026-01-05
-  type: ["bachelor-project", "master-project"]
-  description: |
-    Foundation models have become a game-changer in several fields due to their strong generalization capabilities after some form of model adaptation, with fine-tuning being the most common approach. In this project, we aim to evaluate the effectiveness of Low-Rank Adaptation (LoRA) methods in terms of model performance, model size, and memory usage. While conventional full fine-tuning often yields high accuracy, LoRA can represent a more sustainable yet still effective alternative for model adaptation. <br /><br />
-    In this project, the student will implement a LoRA-based approach to adapt a pre-trained GNN-based model to new, unseen target datasets in the context of Water Distribution Networks (WDNs). The pre-trained model has been trained on several WDNs for pressure reconstruction, and the goal is to adapt it to make predictions on unseen WDN topologies with different operating conditions. The LoRA-based adaptation will be compared against a conventional full fine-tuning approach. <br /><br />
-    References:<br />
-    <a href="https://openreview.net/forum?id=nZeVKeeFYf9">LoRA: Low-Rank Adaptation of Large Language Models.</a>
-    <a href="https://openreview.net/pdf?id=gxhZj6uvFC">Graph low-rank adapters of high regularityfor graph neural networks and graph transformers.</a>
-    <a href="https://openreview.net/pdf?id=hcoxm3Vwgy">ELoRA: Low-Rank Adaptation for Equivariant GNNs</a>
-
-- title: "Centrality-Aware Learning vs Graph Neural Networks for State Estimation in Wastewater Systems"
-  supervisors: ["Revin Naufal Alief", "Dilek Düştegör"]
-  available: true
-  date: 2026-01-05
-  type: ["bachelor-project", "student-colloquium", "master-internship", "master-project"]
-  description: |
-    Wastewater systems can naturally be represented as graphs, where nodal pressure dynamics depend on both hydraulic conditions and network topology. Recent studies have demonstrated that standard deep learning models, such as multilayer perceptrons and convolutional neural networks, can achieve high pressure prediction accuracy when augmented with node centrality metrics (e.g., degree, betweenness, and closeness). These metrics implicitly encode structural information without explicitly modeling graph connectivity. However, despite promising results, such approaches have not yet been systematically compared with Graph Neural Networks (GNNs), which explicitly learn relational dependencies and are considered the natural baseline for topology-aware learning in WDNs.
-    In this project, the student will investigate the extent to which centrality-aware feature engineering can serve as an alternative to GNN-based models for pressure prediction in WDNs. The project will involve a comparative study of centrality-aware neural networks and GNN architectures applied to benchmark water distribution networks under varying demand patterns and operating conditions. The analysis will focus on prediction performance, robustness to topology variations, generalization across different networks, and computational complexity.
-    The project scope will be adjusted according to the study level. Bachelor-level projects will focus on reproducing existing baselines and conducting a controlled comparison between centrality-aware models and a single GNN architecture. Master-level projects may extend the analysis to include cross-network transfer learning, partial observability scenarios, and ablation studies to identify which aspects of network topology are captured by centrality metrics versus explicit graph representations. The outcomes of this project aim to clarify the practical trade-offs between implicit and explicit topology encoding in machine learning models for water infrastructure systems.><br />
-    Reference: (Not exhaustive)<br/>
-    <a href="https://networking.ifip.org/2025/images/Net25_papers/1571131460.pdf">Centrality-Aware Machine Learning for Water Network Pressure Prediction.</a>
-
 - title: "A Systematic Review of Graph Neural Network Applications in Wastewater Systems"
   supervisors: ["Revin Naufal Alief", "Dilek Düştegör"]
   available: true
@@ -297,30 +272,6 @@
     <a href="https://doi.org/10.1016/j.compind.2019.103181">H. Groefsema, N.R.T.P. van Beest, A. Armas-Cervantes, Efficient conditional compliance checking of business process models, Computers in Industry, Volume 115, 2020.</a>
     <a href="https://doi.org/10.1145/1514894.1514924">Alin Deutsch, Richard Hull, Fabio Patrizi, and Victor Vianu. 2009. Automatic verification of data-centric business processes. In Proceedings of the 12th International Conference on Database Theory (ICDT '09).</a>
     <a href="https://doi.org/10.1109/TSE.2023.3319086">N. van Beest, H. Groefsema, A. Cryer, G. Governatori, S. C. Tosatto and H. Burke, Cross-Instance Regulatory Compliance Checking of Business Process Event Logs, in IEEE Transactions on Software Engineering, vol. 49, no. 11, pp. 4917-4931, Nov. 2023.</a>
-
-- title: Explaining Graph Neural Networks
-  supervisors: ["Andrés Tello"]
-  available: true
-  date: 2025-02-01
-  type: ["student-colloquium"]
-  description: |
-    References:<br />
-    <a href="https://openreview.net/pdf?id=WIzzXCVYiH">Wang, X., & Shen, H. W. GNNBoundary: Towards Explaining Graph Neural Networks through the Lens of Decision Boundaries. In The Twelfth International Conference on Learning Representations.</a>
-    <a href="https://openreview.net/pdf?id=IjMUGuUmBI">Müller, P., Faber, L., Martinkus, K., & Wattenhofer, R. (2024). GraphChef: Decision-Tree Recipes to Explain Graph Neural Networks. In The Twelfth International Conference on Learning Representations.</a>
-    <a href="https://openreview.net/pdf?id=2Q8TZWAHv4">Lu, S., Mills, K. G., He, J., Liu, B., & Niu, D. (2024). GOAt: Explaining graph neural networks via graph output attribution. arXiv preprint arXiv:2401.14578.</a>
-    <a href="https://arxiv.org/pdf/2209.07924">Wang, X., & Shen, H. W. (2022). Gnninterpreter: A probabilistic generative model-level explanation for graph neural networks. arXiv preprint arXiv:2209.07924.</a>
-
-- title: Generalization in Graph Neural Networks
-  supervisors: ["Andrés Tello"]
-  available: true
-  date: 2025-02-01
-  type: ["student-colloquium"]
-  description: |
-    References:<br />
-    <a href="https://openreview.net/pdf?id=qaJxPhkYtD">Kanatsoulis, C., & Ribeiro, A. Counting Graph Substructures with Graph Neural Networks. In The Twelfth International Conference on Learning Representations.</a>
-    <a href="https://openreview.net/pdf?id=4IT2pgc9v6">Liu, H., Feng, J., Kong, L., Liang, N., Tao, D., Chen, Y., & Zhang, M. (2023). One for all: Towards training one graph model for all classification tasks. arXiv preprint arXiv:2310.00149.</a>
-    <a href="https://openreview.net/pdf?id=EYjfLeJL4l">Lee, H., Yoon, K., 2023. Towards better generalization with flexible representation of multi-module graph neural networks. Transactions on Machine Learning Research.</a>
-    <a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Yu_Mind_the_Label_Shift_of_Augmentation-Based_Graph_OOD_Generalization_CVPR_2023_paper.pdf">Yu, J., Liang, J., & He, R. (2023). Mind the Label Shift of Augmentation-based Graph OOD Generalization. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (pp. 11620-11630).</a>
 
 - title: Cluster Scheduling for DLT workloads
   supervisors: ["Kawsar Haghshenas", "Mahmoud Alasmar"]
