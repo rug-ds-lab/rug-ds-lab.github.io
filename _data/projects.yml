@@ -91,27 +91,46 @@
     References: <br/>
     <a href="https://arxiv.org/abs/2509.26476">Regression Language Models for Code</a>
 
-- title: "An Online, Continuous, Self-Adaptive Pipeline for Water Distribution Network State Estimation"
-  supervisors: ["Huy Truong", "Dilek Düştegör"]
+- title: "Hydraulic State Forecasting with Spatio-Temporal Graph Neural Networks"
+  supervisors: ["Huy Truong", "Alexander Lazovik"]
   available: true
-  date: 2026-01-09
+  date: 2026-12-17
   type: ["bachelor-project", "master-project", "master-internship"]
   description: |
-    Deploying machine-learning pipelines in real-world systems is challenging due to data distribution drift and inherent instability. Conventional machine-learning models typically rely on fixed weights optimized for a specific training distribution, which leads to performance degradation when exposed to unseen and noisy data in practice. To address this limitation, this group project develops a framework that supports online learning and introduces an evaluation benchmark that more closely reflects real-world operating conditions.
-    Specifically, the project consists of two main components:
-    1. A pipeline built around a pretrained Graph Neural Network (GNN) to estimate unknown hydraulic measurements from a limited set of sensors deployed across a water distribution network. This component focuses on implementing a Test-Time Training strategy that adapts model weights using only incoming test inputs.
-    2. A benchmarking platform that simulates real-world steady-state snapshots, incorporating hydraulic measurements such as pressure, demand, and network topology across multiple water distribution systems. The benchmark is designed to evaluate the robustness and adaptability of machine-learning pipelines under what-if analyses and out-of-distribution conditions.
-    
-    References: <br/>
-    <a href="https://proceedings.mlr.press/v119/sun20b.html">Test-Time Training with Self-Supervision for Generalization under Distribution Shifts.</a>
+    Water Distribution Networks play a critical role in delivering clean water to millions of households, making their security and resilience essential. Given their scale and complexity, water experts have traditionally relied on mathematical simulations to create digital versions and indirectly monitor the physical counterparts. However, simulation-based approaches expose limits in scalability, generalizability, and, crucially, predictability. This project aims to enhance predictive capability by forecasting the upcoming hydraulic network states from historical graph-structured data. In particular, the candidate will have an opportunity to implement, train, and benchmark a spatio-temporal graph neural network against baseline models using large-scale datasets. This project is suited to candidates with a solid background in Machine Learning and with an interest in applying AI to real-world engineering challenges.       
+    Reference: <br/>
+    <a href="https://www.sciencedirect.com/science/article/pii/S0893608025011505">Corradini, Flavio, et al. "A systematic literature review of spatio-temporal graph neural network models for time series forecasting and classification." Neural Networks 195 (2026): 108269.</a>
+    <a href="https://arxiv.org/abs/2404.18211">Zheng, Yanping, Lu Yi, and Zhewei Wei. "A survey of dynamic graph neural networks." Frontiers of Computer Science 19.6 (2025): 196323.</a>
 
-- title: "Multivariate State Estimation in Drinking Water Distribution Networks"
+- title: "State Estimation with Graph Kolmogorov-Arnold Networks"
+  supervisors: ["Huy Truong", "Alexander Lazovik"]
+  available: true
+  date: 2026-12-17
+  type: ["bachelor-project", "master-project", "master-internship"]
+  description: |
+    Kolmogorov-Arnold Networks (KANs) have recently emerged as a new deep learning architecture challenging the well-known Multi-Layer Perceptrons in terms of efficiency and interpretability. This project aims to investigate the application of KANs to state estimation in water distribution networks, often under conditions of limited sensor availability. In particular, the candidate will develop and train a graph-based KAN model to estimate hydraulic values at unobserved points using measurements from a sparse set of sensors. A key research objective is to evaluate the generalization and robustness when the proposed model is applied to unseen, out-of-distribution scenarios. This project is ideal for candidates with a strong foundation in Deep Learning and with an interest in leveraging AI to address real-world problems.
+    Reference: <br/>
+    <a href="https://arxiv.org/abs/2404.19756">Liu, Ziming, et al. "KAN: Kolmogorov–arnold networks." International conference on learning representations. Vol. 2025. 2025.</a>
+    <a href="https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2023WR036741">Truong, Huy, et al. "Graph neural networks for pressure estimation in water distribution systems." Water Resources Research 60.7 (2024): e2023WR036741.</a>
+
+- title: "Let's Build a Traffic Digital Twin for Groningen!"
   supervisors: ["Huy Truong", "Andrés Tello", "Alexander Lazovik"]
   available: true
-  date: 2026-01-09
+  date: 2026-12-17
   type: ["bachelor-project", "master-project", "master-internship"]
   description: |
-    Monitoring water distribution networks plays the main role in ensuring safe drinking water delivery to millions of residents in the urban area. Traditionally, this task relies on physics-based mathematical simulations; however, such models require a large number of parameters and frequent recalibration to maintain accuracy consistent with sensor measurements. As an alternative, recent studies have proposed data-driven approaches based on Graph Neural Networks (GNNs), which leverage pressure measurements from a limited set of sensors at known locations to infer pressure values at unmonitored nodes in the network. Building on this idea, the project extends the existing univariate method to a multivariate framework, aiming to jointly estimate multiple hydraulic quantities, including pressure, demand, flow rate, head loss, and others. The candidate is expected to have a basis of machine-learning foundation and proficiency in one of the deep learning frameworks (PyTorch, TensorFlow).
+    A digital twin provides a virtual representation of a physical entity that is often difficult to manage and monitor due to its scale and complexity. This ambitious project aims to develop a digital twin of Groningen’s urban traffic system. In particular, the candidate will analyze and integrate three large-scale datasets, covering approximately 500 km of roads and containing traffic signs, roadworks, and other infrastructural objects, to construct a realistic simulation environment. Building on this, the candidate will implement an optimization algorithm to automatically control traffic flows in a subset of designed scenarios. Simulation outputs and collected measurements will subsequently be provided to researchers to support their analysis and the enhancement of traffic quality in Groningen. This project is ideal for candidates with experience in modeling, optimization, and, ideally, simulation.  
+    Reference: <br/>
+    <a href="https://link.springer.com/article/10.1007/s10462-026-11676-6">Zhang, Xiaocai, et al. "Reinforcement learning for traffic signal control in large-scale transportation networks: a systematic literature review." The Artificial Intelligence Review 59.12 (2026): 277.</a>
+    
+
+- title: "Multivariate State Estimation in Drinking Water Distribution Networks"
+  supervisors: ["Huy Truong", "Alexander Lazovik"]
+  available: true
+  date: 2026-12-17
+  type: ["master-project", "master-internship"]
+  description: |
+    Monitoring water distribution networks plays a main role in ensuring safe drinking water delivery to millions of residents in the urban area. Traditionally, this task relies on physics-based mathematical simulations; however, such models require a large number of parameters and frequent recalibration to maintain accuracy consistent with sensor measurements. As an alternative, recent studies have proposed data-driven approaches based on Graph Neural Networks (GNNs), which leverage pressure measurements from a limited set of sensors at known locations to infer pressure values at unmonitored nodes in the network. Building on this idea, the project extends the existing univariate method to a multivariate framework, aiming to jointly estimate multiple hydraulic quantities, including pressure, demand, flow rate, head loss, and others. The candidate is expected to have a basis of machine-learning foundation and proficiency in one of the deep learning frameworks (PyTorch, TensorFlow).
     
     Reference: <br/>
     <a href="https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2023WR036741">Graph Neural Networks for Pressure Estimation in Water Distribution Systems**.**</a>
