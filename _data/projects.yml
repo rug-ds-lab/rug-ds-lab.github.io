@@ -1,3 +1,32 @@
+- title: "Edge-centric Graph Neural Networks for flow estimation"
+  supervisors: ["Andrés Tello", "Alexander Lazovik"]
+  available: true
+  date: 2026-12-17
+  type: ["bachelor-project", "master-project"]
+  description: |
+    Graph Neural Networks (GNNs) are the state-of-the-art solutions for problems defined over graph-structured data, e.g., traffic forecasting, state estimation in water networks, molecules' property prediction, among others. The fundamental GNN models follows a vertex-centric approach to compute the embeddings, or feature representations, which are used for the downstream prediction task. This approach successfully addresses prediction tasks at node and graph levels, but it limits the predictive capabilities in tasks involving edge-property estimation. The goal of this project is to evaluate different approaches to include edge properties during information propagation in GNN-based models to produce edge embeddings. Then, those learned embeddings are used for the final prediction task. The student will evaluate the proposed approaches to solve flow estimation problems using large-scale datasets. The candidate students should be familiar with machine learning model training using pytorch.<br /><br />
+    References:<br />
+    <a href="https://arxiv.org/pdf/1806.01261#page=9.58">Relational inductive biases, deep learning, and graph networks.</a>
+    <a href="https://openreview.net/pdf?id=DvvEByY0Xa">Message Passing on the Edge: Towards Scalable and Expressive GNNs.</a>
+    <a href="https://openreview.net/pdf?id=AEHtq4xHSU">Towards characterizing the value of edge embeddings in Graph Neural Networks</a>
+
+
+- title: "Static and Time-Aware Graph-based Regression Models for edge-property estimation"
+  supervisors: ["Andrés Tello", "Alexander Lazovik"]
+  available: true
+  date: 2026-12-17
+  type: ["bachelor-project", "master-project"]
+  description: |
+    Common tasks addressed by Graph Neural Networks (GNNs) include node- and graph-level classification and regression. Edge-level prediction tasks have traditionally focused on link prediction, where the objective is to predict the existence of a link between a pair of nodes. Comparatively less attention has been paid to edge-level regression tasks, which involves predicting continuous-valued properties associated with edges. Such tasks arise in several application domains, including flow estimation in water distribution networks.
+    <br /><br />
+    The goal of this project is to investigate the benefits of incorporating temporal information into edge-level regression tasks. First, the student will implement a GNN-based model that reconstructs missing edge properties from a single, partially observed snapshot. This model will serve as a baseline. The student will then implement and evaluate a time-aware model that incorporates historical observations to improve the reconstruction of missing edge properties at the current time step.
+    <br /><br />
+    The candidate students should be familiar with machine learning model training using pytorch.<br /><br />
+    References:<br />
+    <a href="https://openreview.net/pdf?id=4k4cocpu">Benchmarking Edge Regression on Temporal Networks.</a>
+    <a href="https://www.sciencedirect.com/science/article/pii/S0378778826014118">Virtual smart metering in district heating networks via heterogeneous spatial-temporal graph neural networks.</a>    
+
+
 - title: "Comparing Sensor Placement Strategies for Wastewater State Estimation under Extreme Sensor Sparsity"
   supervisors: ["Revin Naufal Alief", "Dilek Düştegör"]
   available: true
