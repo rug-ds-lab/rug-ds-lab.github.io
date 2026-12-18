@@ -156,7 +156,7 @@
 - title: "Evaluating Server-Based and Serverless Deployment Strategies for Machine Learning Prediction Workloads in KServe"
   supervisors: ["Mahmoud Alasmar", "Alexander Lazovik"]
   available: true
-  date: 2026-01-09
+  date: 2027-01-01
   type: ["bachelor-project"]
   description: |
     KServe is an open-source, Kubernetes-native framework for deploying machine learning inference services. It supports both server-based deployments using standard Kubernetes resources and serverless deployments using Knative, enabling request-driven autoscaling and scale-to-zero capabilities. This project aims to evaluate the system-level performance (latency, throughput, resource usage) of server-based and serverless deployment strategies for classical machine learning prediction workloads using KServe. The study focuses on CPU-only inference services based on scikit-learn and XGBoost models. In the first phase, representative prediction machine learning models will be trained to generate inference workloads. In the second phase, these models will be deployed using KServe under two configurations: (i) Kubernetes-based deployments with Horizontal Pod Autoscaling (HPA), and (ii) Knative-based serverless deployments with request-driven autoscaling. A stream of controlled query workloads will be generated to simulate different traffic patterns. The evaluation will focus on latency, throughput, autoscaling responsiveness, CPU and memory utilization, and cold-start overhead. The results will highlight the trade-offs between performance, scalability, and resource efficiency in server and serverless ML serving environments, and how each deployment strategy can be adapted depending on the type of workloads.
@@ -168,19 +168,19 @@
     <a href="https://knative.dev/docs/">Knative Technical Overview</a>
     <a href="https://kserve.github.io/website/docs/intro">KServe Documentation</a>
   
-- title: "Estimating Inference Latency of  Deep Learning Models Using Roofline Analysis"
+- title: "Estimating Inference Latency of Deep Learning Models Using Roofline Analysis"
   supervisors: ["Mahmoud Alasmar", "Alexander Lazovik"]
   available: true
-  date: 2026-01-09
+  date: 2027-01-01
   type: ["bachelor-project"]
   description: |
-    Accurate estimation of inference latency is critical for meeting service-level objectives (SLOs) in large language model (LLM) serving systems. While classical ML prediction methods can be leveraged for the estimation task, their accuracy highly depends on the type of selected features. On the other hand, analytical performance models, such as the Roofline analysis, provide a hardware-aware upper bound on achievable performance; however, their applicability for latency estimation remains an open question. This project investigates how Roofline analysis can be integrated with ML prediction methods for improved estimation of end-to-end inference latency of LLM queries on a single GPU. A small set of representative LLMs will be selected, and inference latency will be measured under controlled conditions (Sequence length, batch size). Roofline-related metrics, such as arithmetic intensity and memory bandwidth utilization, will be collected using GPU profiling tools. These metrics will be used to estimate processing time and to build regression models that predict end-to-end inference latency. The evaluation will analyze prediction error, sensitivity to model size and input length, and the limitations of Roofline-based estimation.
+    Accurate estimation of inference latency is critical for meeting service-level objectives (SLOs) in large language model (LLM) serving systems. If a serving system can predict the latency of a query before running it, it can decide whether the query will violate its SLO and act accordingly (e.g., reject, reroute, or reschedule it). Classical ML methods can be used for this prediction, but their accuracy depends heavily on the selected features. Analytical models such as Roofline analysis provide a hardware-aware bound on achievable performance, but their suitability for latency estimation remains an open question. This project compares Roofline-based and ML-based latency estimators and evaluates them on a concrete task: predicting SLO violations of LLM inference queries on a single GPU.<br />
     References: <br/>
     <a href="https://mlforsystems.org/assets/papers/neurips2024/paper28.pdf">Predicting LLM Inference Latency: A Roofline-Driven ML Method</a>
 
 - title: "Evaluating the Performance of vLLM and DeepSpeed for Serving LLM Inference Queries"
   supervisors: ["Mahmoud Alasmar", "Alexander Lazovik"]
-  available: true
+  available: false
   date: 2026-01-09
   type: ["master-project"]
   description: |
@@ -191,7 +191,7 @@
 
 - title: "Estimating Time and Resource Usage of SLURM Jobs Using RLM"
   supervisors: ["Mahmoud Alasmar", "Alexander Lazovik"]
-  available: true
+  available: false
   date: 2026-01-09
   type: ["master-project", "master-internship"]
   description: |
@@ -248,7 +248,7 @@
 
 - title: "DL Jobs Generator"
   supervisors: ["Kawsar Haghshenas", "Mahmoud Alasmar"]
-  available: true
+  available: false
   date: 2024-11-01
   type: ["bachelor-internship"]
   description: |
@@ -256,7 +256,7 @@
 
 - title: "Implementation of Hardware Monitoring APIs"
   supervisors: ["Kawsar Haghshenas", "Mahmoud Alasmar"]
-  available: true
+  available: false
   date: 2024-11-01
   type: ["bachelor-internship"]
   description: |
@@ -293,7 +293,7 @@
 
 - title: "Benchmarking AI Workloads on GPU Cluster"
   supervisors: ["Kawsar Haghshenas", "Mahmoud Alasmar"]
-  available: true
+  available: false
   date: 2025-01-21
   type: ["bachelor-project"]
   description: |
@@ -329,7 +329,7 @@
 
 - title: Cluster Scheduling for DLT workloads
   supervisors: ["Kawsar Haghshenas", "Mahmoud Alasmar"]
-  available: true
+  available: false
   date: 2025-01-27
   type: ["student-colloquium"]
   description: |
@@ -341,7 +341,7 @@
 
 - title: Estimating Deep Learning GPU Memory Consumption
   supervisors: ["Kawsar Haghshenas", "Mahmoud Alasmar"]
-  available: true
+  available: false
   date: 2023-12-11
   type: ["student-colloquium"]
   description: |
@@ -353,7 +353,7 @@
 
 - title: Leveraging Structural Similarity for Performance Estimation of Deep Learning Training Jobs
   supervisors: ["Mahmoud Alasmar"]
-  available: true
+  available: false
   date: 2025-04-04
   type: ["master-internship"]
   description: |
