@@ -11,7 +11,7 @@
     <a href="https://openreview.net/pdf?id=AEHtq4xHSU">Towards characterizing the value of edge embeddings in Graph Neural Networks</a>
 
 
-- title: "Static and Time-Aware Graph-based Regression Models for edge-property estimation"
+- title: "Time-Aware Graph-based Models for edge regression tasks."
   supervisors: ["Andrés Tello", "Alexander Lazovik"]
   available: true
   date: 2026-12-17
