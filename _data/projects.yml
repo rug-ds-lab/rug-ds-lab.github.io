@@ -1,3 +1,14 @@
+- title: "Workflow models for distributed multi-party AI collaboration"
+  supervisors: ["Heerko Groefsema"]
+  available: true
+  date: 2026-12-18
+  type: ["bachelor-project", "master-project"]
+  description: |
+    The Business Process Model and Notation (BPMN) specifies workflow models for applications by business.
+    However, as businesses increasingly apply AI to execute tasks or entire sub-flows, such workflow models require additional support for agentic collaboration and decision-making.
+    Meanwhile, tools like n8n implement their own workflow modeling languages.
+    This project investigates the requirements and modeling languages to support AI workflows.
+
 - title: "Physics-Guided Diagnosis of Anomalies in Water Distribution Networks"
   supervisors: ["Samer Ahmed", "Dilek Düştegör"]
   available: true
@@ -392,30 +403,4 @@
     <br />References:<br />
     <a href="https://doi.org/10.1145/2882903.2915236">Fei Bi, Lijun Chang, Xuemin Lin, Lu Qin, and Wenjie Zhang. 2016. Efficient Subgraph Matching by Postponing Cartesian Products. In Proceedings of the 2016 International Conference on Management of Data (SIGMOD '16). Association for Computing Machinery, New York, NY, USA, 1199–1214</a>
     <a href="https://www.usenix.org/conference/nsdi23/presentation/lai-fan">Lai, F., Dai, Y., Madhyastha, H. V., & Chowdhury, M. (2023). {ModelKeeper}: Accelerating {DNN} training via automated training warmup. In 20th USENIX Symposium on Networked Systems Design and Implementation (NSDI 23) (pp. 769-785).</a>
-
-- title: Obtaining Alignments from Transition Graphs
-  supervisors: ["Heerko Groefsema"]
-  available: true
-  date: 2025-12-05
-  type: ["bachelor-project", "master-project"]
-  description: |
-    The practice of checking conformance of business process models has revolutionized the industry through the amount of insight it creates into the process flows of businesses. Conformance checking entails matching an event log (which details events of past executions) against a business process model (which details the prescribed process flow) through a so called alignment. Any deviation from the prescribed process flow is detected and reported. Generally, alignments are obtained by matching the so called token replay of process models (e.g., Petri nets) against events in logs. Our Transition Graphs are also obtained from token replays, but offer further insight into parallel executions than regular Reachability Graphs. As a result, we are interested in the applicability of obtaining alignments using Transition Graphs, especially when matched against event logs that include lifecycle events and thus offer parallel execution data. In this project we ask the student to implement and evaluate the applicability of such an approach.
-    <br />References:<br />
-    <a href="https://doi.org/10.1109/TSC.2016.2579621" rel="nofollow">H. Groefsema, N.R.T.P. van Beest, and M. Aiello (2016) A Formal Model for Compliance Verification of Service Compositions. IEEE Transactions on Service Computing.</a>
-    <a href="https://link.springer.com/content/pdf/10.1007/978-3-319-99414-7.pdf" rel="nofollow">Carmona, Josep, et al. "Conformance checking." Switzerland: Springer.[Google Scholar] (2018).</a>
-    <a href="https://github.com/rug-ds-lab/BPMVerification" rel="nofollow">BPMVerification package</a>
-
-- title: Obtaining Alignments from behavior
-  supervisors: ["Heerko Groefsema"]
-  available: true
-  date: 2025-12-05
-  type: ["master-project"]
-  description: |
-    The practice of checking conformance of business process models has revolutionized the industry through the amount of insight it creates into the process flows of businesses. Conformance checking entails matching an event log (which details events of past executions) against a business process model (which details the prescribed process flow) through a so called alignment. Any deviation from the prescribed process flow is detected and reported. Generally, alignments are obtained by matching the so called token replay of process models (e.g., Petri nets) against events in logs. Instead, we would like to investigate comparing event logs against a specification of ordering relations to achieve a significant performance increase. 
-
-
-
-
-
-
 
