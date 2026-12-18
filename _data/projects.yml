@@ -106,6 +106,17 @@
     <a href="https://www.sciencedirect.com/science/article/abs/pii/S0043135423007005">Zanfei, Ariele, et al. "Shall we always use hydraulic models? A graph neural network metamodel for water system calibration and uncertainty assessment." Water Research 242 (2023): 120264.</a>
     <a href="https://ascelibrary.org/doi/abs/10.1061/(ASCE)WR.1943-5452.0000191">Ostfeld, Avi, et al. "Battle of the water calibration networks." Journal of water resources planning and management 138.5 (2012): 523-532. </a>
 
+- title: "Hydraulic State Forecasting with Spatio-Temporal Graph Neural Networks"
+  supervisors: ["Huy Truong", "Alexander Lazovik"]
+  available: true
+  date: 2026-12-17
+  type: ["bachelor-project", "master-project", "master-internship"]
+  description: |
+    Water Distribution Networks play a critical role in delivering clean water to millions of households, making their security and resilience essential. Given their scale and complexity, water experts have traditionally relied on mathematical simulations to create digital versions and indirectly monitor the physical counterparts. However, simulation-based approaches expose limits in scalability, generalizability, and, crucially, predictability. This project aims to enhance predictive capability by forecasting the upcoming hydraulic network states from historical graph-structured data. In particular, the candidate will have an opportunity to implement, train, and benchmark a spatio-temporal graph neural network against baseline models using large-scale datasets. This project is suited to candidates with a solid background in Machine Learning and with an interest in applying AI to real-world engineering challenges.       
+    Reference: <br/>
+    <a href="https://www.sciencedirect.com/science/article/pii/S0893608025011505">Corradini, Flavio, et al. "A systematic literature review of spatio-temporal graph neural network models for time series forecasting and classification." Neural Networks 195 (2026): 108269.</a>
+    <a href="https://arxiv.org/abs/2404.18211">Zheng, Yanping, Lu Yi, and Zhewei Wei. "A survey of dynamic graph neural networks." Frontiers of Computer Science 19.6 (2025): 196323.</a>
+
 - title: "State Estimation with Graph Kolmogorov-Arnold Networks"
   supervisors: ["Huy Truong", "Alexander Lazovik"]
   available: true
@@ -127,7 +138,6 @@
     Reference: <br/>
     <a href="https://link.springer.com/article/10.1007/s10462-026-11676-6">Zhang, Xiaocai, et al. "Reinforcement learning for traffic signal control in large-scale transportation networks: a systematic literature review." The Artificial Intelligence Review 59.12 (2026): 277.</a>
     
-
 - title: "Multivariate State Estimation in Drinking Water Distribution Networks"
   supervisors: ["Huy Truong", "Alexander Lazovik"]
   available: true
