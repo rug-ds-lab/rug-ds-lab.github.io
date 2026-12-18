@@ -4,7 +4,6 @@ title: Research Areas
 ---
 
 <h2>Distributed Systems for Real-World Impact</h2>
-<hr>
 <p>We design next-generation distributed systems that combine Artificial Intelligence, Digital Twins, and adaptive data infrastructures to tackle complex societal and industrial challenges.</p>
 <p>Our research addresses a simple but urgent question:</p>
 <div style="text-align: center; padding: 8pt;">
@@ -13,7 +12,16 @@ title: Research Areas
 <p>From water infrastructure and energy systems to manufacturing and smart environments, we build systems that evolve with their environment, rather than requiring costly shutdowns, recalibration, or manual intervention.</p>
 
 <h2>What We Do</h2>
-<hr>
+<p>
+    We investigate how data, computation and decision-making can be distributed and coordinated across large-scale, heterogeneous and evolving systems.
+    Our research addresses fundamental challenges in scalability, adaptability, reliability and resource efficiency, spanning distributed architectures, real-time data processing and process management.
+</p>
+<p>
+    Artificial intelligence plays a key role in our research.
+    We develop and exploit AI techniques, particularly Graph Neural Networks (GNNs), to capture the structure and dynamics of networked systems and support monitoring, prediction and distributed decision-making.
+    In addition, we investigate how AI workflows can support multi-party AI processes for distributed collaborative decision-making.
+    Finally, AI itself constitutes a major application domain for distributed systems, raising research challenges in decentralization through distributed data management, collaborative training, resource allocation and efficient inference.
+</p>
 <p>We work at the intersection of:</p>
 <ul>
     <li>Distributed & Service-Oriented Systems</li>
@@ -23,21 +31,12 @@ title: Research Areas
     <li>Real-time Analytics & Compliance</li>
     <li>Evolutionary Self-Managing Data Pipelines & Processes</li>
 </ul>
-<p>Our core strength lies in bridging theory and practice: we design scalable architectures and learning methods, and validate them using real sensor data, operational infrastructures, and industry-relevant use cases.</p>
-
-<h2>Current Research Projects:</h2>
-<hr>
-{% assign ordered_research = site.research | sort:"end" %}
-{% for research in ordered_research %}
-    <div class="research" style="margin-left: 1rem; margin-bottom: 10px;">
-        <h4>{{ research.title }}</h4>
-        <p>{{ research.funding }} ({{ research.start }}-{{ research.end }})</p>
-        <p style="font-style: italic;">{{ research.content }}</p>
-    </div>
-{% endfor %}
+<p>
+    We ground our research in real-world applications, particularly in critical infrastructures and intelligent environments, in close collaboration with industrial and public-sector partners.
+    Our core strength lies in bridging theory and practice: we design scalable architectures and learning methods, and validate them using real sensor data, operational infrastructures, and industry-relevant use cases.
+</p>
 
 <h2>Collaboration & Impact</h2>
-<hr>
 <p>We actively collaborate with:</p>
 <ul>
     <li>Water utilities and environmental stakeholders</li>
@@ -46,3 +45,12 @@ title: Research Areas
     <li>International research networks</li>
 </ul>
 
+<h2>Current Research Projects:</h2>
+{% assign ordered_research = site.research | sort:"end" %}
+{% for research in ordered_research %}
+<div class="research" style="margin-left: 1rem; margin-bottom: 10px;">
+    <h4>{{ research.title }}</h4>
+    <p>{{ research.funding }} ({{ research.start }}-{{ research.end }})</p>
+    <p style="font-style: italic;">{{ research.content }}</p>
+</div>
+{% endfor %}
