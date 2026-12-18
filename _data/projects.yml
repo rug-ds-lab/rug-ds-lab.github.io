@@ -1,3 +1,34 @@
+- title: "Physics-Guided Diagnosis of Anomalies in Water Distribution Networks"
+  supervisors: ["Samer Ahmed", "Dilek Düştegör"]
+  available: true
+  date: 2026-12-18
+  type: ["bachelor-project", "master-project"]
+  description: |
+    Anomalies in water distribution networks (WDNs) can arise from physical events, such as leaks, or from faulty sensors. Distinguishing between these is important for effective network monitoring and maintenance.
+    This project investigates how physical constraints, such as conservation of mass, can be combined with machine learning techniques to detect, distinguish and localise different types of anomalies. The candidate will build upon existing datasets and autoencoder-based models, investigating the diagnostic value of physical and reconstruction residuals under different measurement conditions.
+    This project is suitable for candidates interested in explainable AI, anomaly detection and physics-informed machine learning. The scope can be adjusted to suit the candidate's skillset and available timeframe.
+
+- title: "Robust Anomaly Detection under Changing Operating Conditions"
+  supervisors: ["Samer Ahmed", "Dilek Düştegör"]
+  available: true
+  date: 2026-12-18
+  type: ["bachelor-project", "master-project"]
+  description: |
+    Machine learning models for anomaly detection often struggle when operating conditions differ from those encountered during training. In water distribution networks (WDNs), changes in consumption patterns, measurement noise and sensor availability may lead to false alarms or undetected leaks.
+    This project aims to systematically evaluate the robustness of existing anomaly detection methods under such distribution shifts. The candidate will investigate strategies such as adaptive detection thresholds and alternative normalisation techniques to improve detection reliability without compromising sensitivity to genuine anomalies.
+    This project is suitable for candidates interested in applied machine learning, time-series analysis and experimental evaluation.
+
+- title: "Transferable Anomaly Detection across Water Distribution Networks"
+  supervisors: ["Samer Ahmed", "Dilek Düştegör"]
+  available: true
+  date: 2026-12-18
+  type: ["bachelor-project", "master-project"]
+  description: |
+    Machine learning models trained to detect anomalies in a particular water distribution network (WDN) are often difficult to apply to other networks due to differences in topology, size and operating conditions.
+    This project investigates network-independent data representations that enable anomaly detection models to generalise across different WDNs with minimal or no retraining. Potential approaches include local hydraulic representations, physically meaningful features, permutation-invariant architectures and Graph Neural Networks (GNNs).
+    This project is ideal for candidates interested in representation learning, transfer learning and deep learning. The choice of methods and workload can be adjusted to suit the candidate's skillset, degree level and available timeframe.
+
+
 - title: "Edge-centric Graph Neural Networks for flow estimation"
   supervisors: ["Andrés Tello", "Alexander Lazovik"]
   available: true
