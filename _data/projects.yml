@@ -1,3 +1,28 @@
+- title: "Comparing Sensor Placement Strategies for Wastewater State Estimation under Extreme Sensor Sparsity"
+  supervisors: ["Revin Naufal Alief", "Dilek Düştegör"]
+  available: true
+  date: 2026-12-17
+  type: ["bachelor-project"]
+  description: |
+    Wastewater networks often have only a small number of sensors, making it difficult to monitor water levels across the network. Graph Neural Networks (GNNs) can estimate water levels at unmonitored locations, but their performance depends on where sensors are placed. Our previous work investigated centrality-based placement, coverage-aware placement and centrality-guided random sampling. However, these methods have not yet been systematically compared with other placement strategies under a common experimental setting. In this project, the student will review and compare existing sensor placement strategies, including methods based on spatial coverage, graph distance and, where feasible, hydraulic information. Using an existing GNN-based estimation pipeline, the student will investigate how placement affects reconstruction accuracy as sensor availability decreases, with masking rates up to 99% (around 1% of nodes observed). The evaluation will focus on one wastewater network and unseen rainfall events, and explore how coverage and distance to sensors relate to estimation errors. The candidate is expected to have basic knowledge of machine learning and Python programming. 
+
+    References: <br/>
+    <a href="https://doi.org/10.1109/IE69249.2026.11538983">Coverage-Aware Centrality Strategies for Sparse Sensor Placement in GNN-Based Wastewater Level Estimation</a><br/>
+    <a href="https://doi.org/10.1016/j.watres.2024.122718">Information-theoretic sensor placement for large sewer networks</a><br/>
+    <a href="https://doi.org/10.1016/j.watres.2026.126713">A topology-first and demand-driven sensor placement framework for hydraulic-state reconstruction in urban drainage networks</a>
+
+- title: "Investigating Graph Feature Representations for Wastewater State Estimation under Sparse Sensing Conditions"
+  supervisors: ["Revin Naufal Alief", "Dilek Düştegör"]
+  available: true
+  date: 2026-12-17
+  type: ["bachelor-project"]
+  description: |
+    Wastewater networks often have only a limited number of sensors, making it difficult to estimate water levels at unmonitored locations. Graph Neural Networks (GNNs) can address this problem by exploiting network connectivity, available sensor measurements and additional information about the underlying network. Previous studies have investigated the use of physical pipe attributes, heterogeneous hydraulic components and graph structural representations to improve GNN performance. However, the predictive benefit of these information representations may depend on sensor availability, sensor configuration and the information already captured by the GNN. In this project, the student will investigate and compare three categories of information: static topological information (e.g., centrality metrics, PageRank and positional encodings), static physical information (e.g., pipe length, diameter, slope and hydraulic component types), and layout-dependent information (e.g., distance to sensors and sensor density). Using an existing GNN-based estimation pipeline, the student will conduct controlled experiments to evaluate the individual and combined contributions of these information categories under different levels of sensor sparsity. 
+
+    References: <br/>
+    <a href="https://doi.org/10.1016/j.jhydrol.2025.134306">A graph neural network using physical attributes to improve the system-wide nodal water-level prediction in sparsely monitored urban drainage systems</a><br/>
+    <a href="https://proceedings.mlr.press/v235/canturk24a.html">Graph Positional and Structural Encoder</a><br/>
+    <a href="https://www.sciencedirect.com/science/article/pii/S0043135426015903">Topology-modulated end-to-end graph learning for spatiotemporal state inference of urban drainage systems under sparse monitoring</a><br/>
 
 - title: "Hydraulic State Forecasting with Spatio-Temporal Graph Neural Networks"
   supervisors: ["Huy Truong", "Alexander Lazovik"]
